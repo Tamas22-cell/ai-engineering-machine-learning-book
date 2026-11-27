@@ -1,8 +1,8 @@
 # AI Engineering & Machine Learning
 
-**[Read the Book — AI Engineering & Machine Learning](https://qiskit-engineering-reader.onrender.com/ai/read/1)**
+<p align="center"><a href="https://qiskit-engineering-reader.onrender.com/ai/read/1"><img src="cover.png" alt="AI Engineering & Machine Learning — Independent Learning Edition" width="480"></a></p>
 
-<p align="center"><a href="https://qiskit-engineering-reader.onrender.com/ai/read/1"><img src="https://quantum-ai-showcase.vercel.app/1be65fc1-baeb-4cfa-b84b-b0ded21742a3.png" alt="AI Engineering & Machine Learning — Independent Learning Edition" width="480"></a></p>
+**[Read the Book — AI Engineering & Machine Learning](https://qiskit-engineering-reader.onrender.com/ai/read/1)**
 
 ## From Neural Networks to Autonomous AI Agents
 
