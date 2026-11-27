@@ -1,6 +1,6 @@
 # AI Engineering & Machine Learning
 
-<p align="center"><a href="https://qiskit-engineering-reader.onrender.com/ai/read/1"><img src="cover.png" alt="AI Engineering & Machine Learning — Independent Learning Edition" width="480"></a></p>
+<p align="center"><a href="https://qiskit-engineering-reader.onrender.com/ai/read/1"><img src="assets/book-cover.png" alt="AI Engineering & Machine Learning — Independent Learning Edition" width="480"></a></p>
 
 **[Read the Book — AI Engineering & Machine Learning](https://qiskit-engineering-reader.onrender.com/ai/read/1)**
 
@@ -21,3 +21,13 @@ Open the book in the protected online reader. Sign in to read and navigate the b
 - Hybrid Quantum–AI
 
 [Visit the portfolio](https://quantum-ai-showcase.vercel.app/#publications)
+
+## Local verification
+
+```bash
+pip install -r requirements.txt -r requirements-labs.txt
+python test_reader.py
+python test_labs.py
+```
+
+Standalone reader source and supplementary labs. Separate deployment requires a securely provisioned PDF, database and email configuration. The live reader remains at the link above. Tests have not yet been executed.
