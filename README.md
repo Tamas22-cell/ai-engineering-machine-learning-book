@@ -2,7 +2,7 @@
 
 ## From Neural Networks to Autonomous AI Agents
 
-![Book cover](https://quantum-ai-showcase.vercel.app/1be65fc1-baeb-4cfa-b84b-b0ded21742a3.png)
+![Book cover](cover.png)
 
 **Compiled by Tamás Németh with AI assistance**
 
