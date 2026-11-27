@@ -2,7 +2,7 @@
 
 ## From Neural Networks to Autonomous AI Agents
 
-![Book cover](cover.png)
+<p align="center"><a href="https://qiskit-engineering-reader.onrender.com/ai/read/1"><img src="https://quantum-ai-showcase.vercel.app/1be65fc1-baeb-4cfa-b84b-b0ded21742a3.png" alt="AI Engineering & Machine Learning book cover" width="420"></a></p>
 
 **Compiled by Tamás Németh with AI assistance**
 
